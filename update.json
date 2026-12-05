@@ -2,7 +2,7 @@
   "version": "3.4.0",
   "notes": "Week starts Saturday, and you can change it. Settings now has Week & school: week start day, school days, church day.",
   "files": {
-    "app.js": "https://raw.githubusercontent.com/YOUR-USER/YOUR-REPO/main/app.js",
-    "index.html": "https://raw.githubusercontent.com/YOUR-USER/YOUR-REPO/main/index.html"
+    "app.js": "https://raw.githubusercontent.com/bero411/Reclaim/refs/heads/main/app.js",
+    "index.html": "https://raw.githubusercontent.com/bero411/Reclaim/refs/heads/main/index.html"
   }
 }
